@@ -1,5 +1,5 @@
 # Materias do semestre:
-1. Matemática Aplicada
+1. [Matemática Aplicada](https://github.com/GabrielZoppo/PI4/wiki/Matem%C3%A1tica-Aplicada:)
 2. Análise de circuitos II
 3. Projeto Integrador IV
 4. Matemática Discreta
